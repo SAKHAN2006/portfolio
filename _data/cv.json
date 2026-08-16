@@ -136,48 +136,41 @@
   ],
   "presentations": [
     {
-      "name": "Talk 1 on Relevant Topic in Your Field",
-      "event": "UC San Francisco, Department of Testing",
-      "date": "2012-03-01",
-      "location": "San Francisco, CA, USA",
-      "description": ""
+      "name": "Applied AI for Precision Agriculture and Production Systems",
+      "event": "International Conference on Computing & Emerging Technologies (ICCET 2023)",
+      "date": "2023-05-01",
+      "location": "Lahore, Pakistan",
+      "description": "Presented applied AI research outcomes covering computer vision pipelines for precision agriculture and deployment lessons for ML in production."
     },
     {
-      "name": "Tutorial 1 on Relevant Topic in Your Field",
-      "event": "UC-Berkeley Institute for Testing Science",
-      "date": "2013-03-01",
-      "location": "Berkeley, CA, USA",
-      "description": ""
+      "name": "Symposium on Indigenous Innovations",
+      "event": "Superior University",
+      "date": "2024-11-01",
+      "location": "Lahore, Pakistan",
+      "description": "Delivered insights on AI-driven solutions for indigenous innovation and community-centered technology development."
     },
     {
-      "name": "Talk 2 on Relevant Topic in Your Field",
-      "event": "London School of Testing",
-      "date": "2014-02-01",
-      "location": "London, UK",
-      "description": ""
-    },
-    {
-      "name": "Conference Proceeding talk 3 on Relevant Topic in Your Field",
-      "event": "Testing Institute of America 2014 Annual Conference",
-      "date": "2014-03-01",
-      "location": "Los Angeles, CA, USA",
-      "description": ""
+      "name": "International Diversity and Inclusion in Erasmus+ Mobility",
+      "event": "DiEM Project Consortium",
+      "date": "2025-09-01",
+      "location": "Online",
+      "description": "Discussed inclusive mobility strategies and diversity metrics in Erasmus+ programs and collaborative international education."
     }
   ],
   "teaching": [
     {
-      "course": "Teaching experience 1",
-      "institution": "University 1, Department",
-      "date": "2014-01-01",
-      "role": "Undergraduate course",
-      "description": ""
+      "course": "AirClass Coding Tutor",
+      "institution": "AirClass, Remote (Singapore)",
+      "date": "2025-07-01",
+      "role": "Remote Instruction / Coding Tutor",
+      "description": "Delivered personalized, project-based instruction in Python, data science, and applied AI to more than one hundred learners across Asia-Pacific and the Middle East."
     },
     {
-      "course": "Teaching experience 2",
-      "institution": "University 1, Department",
-      "date": "2015-01-01",
-      "role": "Workshop",
-      "description": ""
+      "course": "STEM Outreach and Academic Mentoring",
+      "institution": "Academic and Community Outreach",
+      "date": "2020-10-01",
+      "role": "Volunteer / Mentor",
+      "description": "Supported outreach activities and mentoring in foundational STEM, computational thinking, and AI literacy for students and early-career learners."
     }
   ],
   "portfolio": [
